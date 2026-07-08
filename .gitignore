@@ -1,0 +1,10 @@
+# Executáveis compilados
+*.exe
+*.out
+src/*.exe
+
+# Ficheiros do VS Code (opcional)
+.vscode/
+
+# Ficheiros temporários do Windows
+Thumbs.db
